@@ -116,4 +116,4 @@ streamlit run main.py
 
 * Dataset: [Kaggle Link](https://www.kaggle.com/datasets/maroofiums/co2-emission/code)
 * Notebook / Kaggle: *([NoteBook Link](https://www.kaggle.com/code/maroofiums/co2-emission-by-countries))*
-* Live Demo: *(Add deployed app link)*
+* Live Demo: *[deployed app link](https://co2emission-by-countries.streamlit.app/)*
